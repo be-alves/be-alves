@@ -61,9 +61,13 @@ Meu foco principal é unir a **lógica de programação, código limpo e design 
 ---
 
 <p align="left">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=be-alves&show_icons=true&theme=codeSTACKr&count_private=true&locale=pt-br" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=be-alves&layout=compact&theme=codeSTACKr&locale=pt-br" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=be-alves&theme=dark&animation=load&duration=2" alt="Detalhes do perfil de be-alves" />
+</p>
+
+<p align="left">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=be-alves&theme=dark&animation=load&duration=2" alt="Linguagens com mais commits de be-alves" />
+      
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=be-alves&theme=dark&animation=load&duration=2" alt="Estatísticas do GitHub de be-alves" />
 </p>
 
 ---
